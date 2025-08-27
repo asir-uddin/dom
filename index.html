@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Styles/style.css">
+    <title>Dom Projects</title>
+    <style>
+        h1{
+            color: brown;
+        }
+        #sec-title{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Hello Dom of Dom</h1>
+    </header>
+    <main id="main-container">
+        <section>
+            <h1>How can I halp you</h2>
+        <ul>
+            <li class="foreign">Rahim</li>
+            <li>Karim</li>
+            <li id="change">Jhontu</li>
+            <li>Keltu</li>
+        </ul>
+        </section>
+        <section id="sec-titles">
+            <h1 id="sec-title">hello present some id class tags </h1>
+            <ul>
+                <li>burger</li>
+                <li>pasta</li>
+                <li>pizza</li>
+                <li>brede</li>
+                <li class="foreign">thai chicken</li>
+                <li class="foreign">naga pesty</li>
+                <li class="foreign">sizling</li>
+            </ul>
+        </section>
+    </main>
+    <script>
+        console.log('Hello Dear Friend')
+        console.log('Hi there, can you here me? I just thinking this ways and this way provide your business plan ')
+
+        const allHeading = document.getElementsByTagName('h1');
+        for(const heading of allHeading){
+            console.log(heading.innerText);
+        }
+        const liCollection = document.getElementsByTagName('li');
+        console.log(liCollection);
+        for( const li of liCollection){
+            console.log(li.innerText);
+        }
+
+
+        const secTitle = document.getElementById('sec-title');
+        console.log(secTitle.innerText);
+        secTitle.innerText = 'I want this food'
+
+        const changeItem = document.getElementById('change');
+        console.log(changeItem);
+        changeItem.innerText = 'kamla khaita kha';
+
+        const foreignItem = document.getElementsByClassName('foreign');
+        console.log(foreignItem);
+        for(const element of foreignItem){
+            console.log(element.innerText);
+        }
+       
+    </script>
+    <script src="js/hello.js"></script>
+    <script src="js/append.js"></script>
+</body>
+</html>
